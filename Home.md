@@ -31,35 +31,32 @@
 
 ## Need statements
 
-  ### Sarah Green-thumb:
-     Sarah needs personalized recommendations and convenient solutions for her garden, considering her limited knowledge and busy schedule.
+   *   Sarah needs personalized recommendations and convenient solutions for her garden, considering her limited knowledge and busy schedule.
+ 
+   *   Ryan needs reliable wholesale options and a diverse product range to efficiently supply quality plants and flowers to his clients.
 
-  ### Ryan Warehouse Botanist: 
-     Ryan needs reliable wholesale options and a diverse product range to efficiently supply quality plants and flowers to his clients.
-
-  ### Taylor Eco-Tech Advocate:
-     Taylor needs eco-friendly plant varieties and innovative solutions to integrate sustainable greenery into urban spaces.
+   *   Taylor needs eco-friendly plant varieties and innovative solutions to integrate sustainable greenery into urban spaces.
 
     
 
 ## Call to actions
 
- *  Increase online and in-store sales
+ *  Increase online and in-store sales:
      [ Shop Now ]
 
- *  Enhance customer engagement and satisfaction
+ *  Enhance customer engagement and satisfaction:
      [ Join Our Green Community ]
 
- *  Strengthen brand commitment to sustainability
+ *  Strengthen brand commitment to sustainability:
      [ Discover Eco-Friendly Plants ]
 
- *  Contact Us Page
+ *  Contact Us Page:
      [ Let's Talk Plants ] 
 
- *  Special Promotions Banner
+ *  Special Promotions Banner:
      [ Limited-Time Offers ]
 
- *  Services Page
+ *  Services Page:
      [ Explore Our Services ]
 
 
