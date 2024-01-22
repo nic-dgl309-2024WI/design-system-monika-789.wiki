@@ -15,17 +15,17 @@
 
  ### Sarah Green-thumb
 
- Sarah, a 35-year-old marketing professional working from home in a suburban area, is an avid gardening enthusiast who recently moved into a new home with a backyard. Despite limited gardening experience, Sarah values eco-friendly practices and seeks convenient solutions, enjoying online research and community gardening events. Sarah prefers hands-on exploration at the local plant nursery, appreciates a diverse selection of plants, and influences her choices based on recommendations from friends, online reviews, and local events. Recently, she discovered Outback Nursery online, prompting her to visit in person for plant and flower purchases, highlighting her commitment to quality and sustainable products.
+ Meet Sarah, a 35-year-old marketing professional working from home in the suburbs. She loves gardening and recently moved to a new house with a backyard. Despite being new to gardening, Sarah values eco-friendly practices and looks for easy solutions. She enjoys online research and community gardening events. Sarah likes visiting local plant nurseries, prefers a variety of plants, and trusts recommendations from friends and online reviews. She discovered Outback Nursery online and visited in person to buy plants, showing her commitment to quality and sustainability.
 
 
    ### Ryan Warehouse Botanist
 
- Ryan, a 40-year-old wholesale warehouse owner in an urban industrial area, is a pragmatic entrepreneur capitalizing on the growing demand for flowers and plants. His business serves as a distribution hub for various retail outlets, garden centers, and event planners. Ryan focuses on efficiently sourcing and delivering quality plants, staying updated on industry trends, and meeting diverse client needs. With a high level of tech-savviness, he leverages online platforms for sourcing and values relationships with reputable nurseries. Having recently discovered Outback Nursery online, Ryan visited in person to purchase flowers and plants, emphasizing his commitment to reliable supply chain management, product quality, and staying informed about market trends.
+ Meet Ryan, a 40-year-old wholesale warehouse owner in the city. He is a practical entrepreneur who saw the demand for flowers and plants going up. His warehouse is like a hub for stores, garden centers, and event planners. Ryan is all about getting good plants efficiently, keeping up with what's popular, and making sure he has what different clients need. He is good with tech stuff and likes using online platforms to find the best plants. Ryan values good relationships with trusted nurseries. Recently, he found Outback Nursery online and decided to visit in person for flowers and plants. This shows he cares about having a reliable supply, top-quality products, and staying updated on what people want.
 
 
    ### Taylor Eco-Tech Advocate
 
- Taylor, a 30-year-old sustainability consultant in the tech industry, is passionate about integrating low-maintenance, air-purifying plants into urban spaces, especially tech-focused offices. She aims to promote well-being and sustainability, seeking partnerships with eco-friendly plant nurseries and exploring tech-driven solutions for easy plant care. Taylor actively engages in sustainability communities online, and she recently discovered Outback Nursery through her online search. Intrigued by their commitment to sustainability, she visited the nursery in person to purchase plants, reflecting her high-tech savvy and hands-on approach to supporting green initiatives.
+ Meet Taylor, a 30-year-old sustainability consultant in the tech industry. She loves adding low-maintenance, air-purifying plants to city offices. Taylor wants to make spaces healthier and more eco-friendly. She looks for partnerships with plant nurseries that care about the environment and likes exploring tech solutions for easy plant care. Taylor found Outback Nursery online, liked their sustainability commitment, and visited in person to buy plants. It shows she cares about tech-savvy and hands-on support for green initiatives.
 
 
 
