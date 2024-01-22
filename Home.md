@@ -3,9 +3,9 @@
 
 ## Business goals
 
-    * Increase online and in-store sales.
-    * Enhance customer engagement and satisfaction.
-    * Strengthen the brand's commitment to sustainability.
+     Increase online and in-store sales.
+     Enhance customer engagement and satisfaction.
+     Strengthen the brand's commitment to sustainability.
 
 
 
@@ -32,35 +32,35 @@
 ## Need statements
 
  1. ### Sarah Green-thumb:
-    * Sarah needs personalized recommendations and convenient solutions for her garden, considering her limited knowledge and busy schedule.
+     Sarah needs personalized recommendations and convenient solutions for her garden, considering her limited knowledge and busy schedule.
 
  2. ### Ryan Warehouse Botanist: 
-    * Ryan needs reliable wholesale options and a diverse product range to efficiently supply quality plants and flowers to his clients.
+     Ryan needs reliable wholesale options and a diverse product range to efficiently supply quality plants and flowers to his clients.
 
  3. ### Taylor Eco-Tech Advocate:
-    * Taylor needs eco-friendly plant varieties and innovative solutions to integrate sustainable greenery into urban spaces.
+     Taylor needs eco-friendly plant varieties and innovative solutions to integrate sustainable greenery into urban spaces.
 
     
 
 ## Call to actions
 
  1. Increase online and in-store sales:
-    * [ Shop Now ]
+     [ Shop Now ]
 
  2. Enhance customer engagement and satisfaction:
-    * [ Join Our Green Community ]
+     [ Join Our Green Community ]
 
  3. Strengthen brand commitment to sustainability:
-    * [ Discover Eco-Friendly Plants ]
+     [ Discover Eco-Friendly Plants ]
 
  4. Contact Us Page:
-    * [ Let's Talk Plants ] 
+     [ Let's Talk Plants ] 
 
  5. Special Promotions Banner:
-    * [ Limited-Time Offers ]
+     [ Limited-Time Offers ]
 
  6. Services Page:
-    * [ Explore Our Services ]
+     [ Explore Our Services ]
 
 
 
@@ -69,29 +69,29 @@
 ### Universal content
      Header
   1. Navigation Menu
-      * Home
-      * About Us
-      * Contact Us
-      * Products
-      * Services
-      * Blog
-      * Gift and Certificate
+       Home
+       About Us
+       Contact Us
+       Products
+       Services
+       Blog
+       Gift and Certificate
   2. Logo and Branding 
  
     Footer
      
-     * About Us
-     * Contact Us
-     * Services
-     * Social Links
-     * Privacy Policy
-     * Terms and Conditions
+      About Us
+      Contact Us
+      Services
+      Social Links
+      Privacy Policy
+      Terms and Conditions
     
 ### Home page
-  1. Header Image
-  2. Introduction
-  3. Product Section
-  4. CTAs
+   1. Header Image
+   2. Introduction
+   3. Product Section
+   4. CTAs
 
 ###  About Us
    1. Our Green Story
