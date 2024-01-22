@@ -73,7 +73,7 @@
   2. Logo and Branding 
  
     Footer
-
+     
      * About Us
      * Contact Us
      * Services
@@ -81,41 +81,41 @@
      * Privacy Policy
      * Terms and Conditions
     
-###  Home page
+### Home page
   1. Header Image
   2. Introduction
   3. Product Section
   4. CTAs
 
-     About Us
+###  About Us
    1. Our Green Story
    2. Meet the Team
    3. CTAs
 
-     Contact Us
+###  Contact Us
    1. Contact Information
    2. Map
    3. Form
    4. CTAs
 
-     Products
+ ### Products
    1. Product Categories
    2. Search and Filter Options
    3. Individual Product Cards
    4. CTAs
 
-    Services
+### Services
   1. Local Delivery Services
   2. Track Your Delivery
   3. Seasonal Planting Services
   4. CTAs
 
-    Blog
+### Blog
   1. Latest Articles
   2. Planting Tips
   3. CTAs
 
-    Gift and Certificates
+### Gift and Certificates
   1. Gift Collections
   2. How to Book
   3. CTAs  
