@@ -28,6 +28,7 @@
  Taylor, a 30-year-old sustainability consultant in the tech industry, is passionate about integrating low-maintenance, air-purifying plants into urban spaces, especially tech-focused offices. She aims to promote well-being and sustainability, seeking partnerships with eco-friendly plant nurseries and exploring tech-driven solutions for easy plant care. Taylor actively engages in sustainability communities online, and she recently discovered Outback Nursery through her online search. Intrigued by their commitment to sustainability, she visited the nursery in person to purchase plants, reflecting her high-tech savvy and hands-on approach to supporting green initiatives.
 
 
+
 ## Need statements
 
  1. ### Sarah Green-thumb:
@@ -38,6 +39,7 @@
 
  3. ### Taylor Eco-Tech Advocate:
     * Taylor needs eco-friendly plant varieties and innovative solutions to integrate sustainable greenery into urban spaces.
+
     
 
 ## Call to actions
@@ -56,6 +58,10 @@
 
  5. Special Promotions Banner:
     * [ Limited-Time Offers ]
+
+ 6. Services Page:
+    * [ Explore Our Services ]
+
 
 
 ## Content outline
