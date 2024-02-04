@@ -3,7 +3,7 @@
 
 ## Business goals
 
-   *  Increase online and in-store sales.
+   *  Increase in-store sales.
    *  Enhance customer engagement and satisfaction.
    *  Strengthen the brand's commitment to sustainability.
 
