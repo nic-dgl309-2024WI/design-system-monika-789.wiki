@@ -15,12 +15,12 @@
 
  ### Sarah Green-thumb
 
- Meet Sarah, a 35-year-old marketing professional working from home in the suburbs. She loves gardening and recently moved to a new house with a backyard. Despite being new to gardening, Sarah values eco-friendly practices and looks for easy solutions. She enjoys online research and community gardening events. Sarah likes visiting local plant nurseries, prefers a variety of plants, and trusts recommendations from friends and online reviews. She discovered Outback Nursery online and visited in person to buy plants, showing her commitment to quality and sustainability.
+ Meet Sarah, a 30-year-old marketing professional working from home in the suburbs. She loves gardening and recently moved to a new house with a backyard. Despite being new to gardening, Sarah values eco-friendly practices and looks for easy solutions. She enjoys online research and community gardening events. Sarah likes visiting local plant nurseries, prefers a variety of plants, and trusts recommendations from friends and online reviews. She discovered Outback Nursery online and visited in person to buy plants, showing her commitment to quality and sustainability.
 
 
    ### Ryan Warehouse Botanist
 
- Meet Ryan, a 40-year-old wholesale warehouse owner in the city. He is a practical entrepreneur who saw the demand for flowers and plants going up. His warehouse is like a hub for stores, garden centers, and event planners. Ryan is all about getting good plants efficiently, keeping up with what's popular, and making sure he has what different clients need. He is good with tech stuff and likes using online platforms to find the best plants. Ryan values good relationships with trusted nurseries. Recently, he found Outback Nursery online and decided to visit in person for flowers and plants. This shows he cares about having a reliable supply, top-quality products, and staying updated on what people want.
+ Meet Ryan, a 29-year-old wholesale warehouse owner in the city. He is a practical entrepreneur who saw the demand for flowers and plants going up. His warehouse is like a hub for stores, garden centers, and event planners. Ryan is all about getting good plants efficiently, keeping up with what's popular, and making sure he has what different clients need. He is good with tech stuff and likes using online platforms to find the best plants. Ryan values good relationships with trusted nurseries. Recently, he found Outback Nursery online and decided to visit in person for flowers and plants. This shows he cares about having a reliable supply, top-quality products, and staying updated on what people want.
 
 
    ### Taylor Eco-Tech Advocate
