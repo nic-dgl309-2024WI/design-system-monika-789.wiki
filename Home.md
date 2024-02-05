@@ -3,9 +3,9 @@
 
 ## Business goals
 
-   *  Increase in-store sales.
+   *  Diverse Product Offering.
    *  Enhance customer engagement and satisfaction.
-   *  Strengthen the brand's commitment to sustainability.
+   *  Quality Assurance and Sustainability Focus.
 
 
 
@@ -15,40 +15,51 @@
 
  ### Sarah Green-thumb
 
- Meet Sarah, a 30-year-old marketing professional working from home in the suburbs. She loves gardening and recently moved to a new house with a backyard. Despite being new to gardening, Sarah values eco-friendly practices and looks for easy solutions. She enjoys online research and community gardening events. Sarah likes visiting local plant nurseries, prefers a variety of plants, and trusts recommendations from friends and online reviews. She discovered Outback Nursery online and visited in person to buy plants, showing her commitment to quality and sustainability.
+ Meet Sarah, a 30-year-old marketing professional working from home in the suburbs. She loves gardening and recently moved to a new house with a 
+ backyard. Despite being new to gardening, Sarah values eco-friendly practices and looks for easy solutions. She enjoys online research and community 
+ gardening events. Sarah likes visiting local plant nurseries, prefers a variety of plants, and trusts recommendations from friends and online reviews. 
+ She discovered Outback Nursery online and visited in person to buy plants, showing her commitment to quality and sustainability.
 
 
-   ### Ryan Warehouse Botanist
+   ###  Alex Floral Artisan
 
- Meet Ryan, a 29-year-old wholesale warehouse owner in the city. He is a practical entrepreneur who saw the demand for flowers and plants going up. His warehouse is like a hub for stores, garden centers, and event planners. Ryan is all about getting good plants efficiently, keeping up with what's popular, and making sure he has what different clients need. He is good with tech stuff and likes using online platforms to find the best plants. Ryan values good relationships with trusted nurseries. Recently, he found Outback Nursery online and decided to visit in person for flowers and plants. This shows he cares about having a reliable supply, top-quality products, and staying updated on what people want.
+ Meet Alex, a 29-year-old florist with a passion for creating beautiful floral arrangements in the city. Alex wants to add more variety to the flower 
+ shop by bringing in outdoor plants. To find the best flowers and plants, Alex looks online for trendy options and trusts recommendations from reliable 
+ nurseries. Alex prefers an easy-to-use website for buying flowers and plants in bulk. Alex found Outback Nursery online and visited them in person to 
+ buy plants and flowers, impressed by their good reputation and unique offerings.
 
+   ### Lisa Event Planner,
 
-   ### Taylor Eco-Tech Advocate
-
- Meet Taylor, a 30-year-old sustainability consultant in the tech industry. She loves adding low-maintenance, air-purifying plants to city offices. Taylor wants to make spaces healthier and more eco-friendly. She looks for partnerships with plant nurseries that care about the environment and likes exploring tech solutions for easy plant care. Taylor found Outback Nursery online, liked their sustainability commitment, and visited in person to buy plants. It shows she cares about tech-savvy and hands-on support for green initiatives.
+ Meet Lisa, a 28-year-old event planner in the city who loves making outdoor events beautiful. She wants to use pretty flowers and plants to make events 
+ look even better. Even though she doesn't know a lot about plants, she likes ones that are easy to find and look nice. Lisa uses the internet to learn 
+ about plants and finds helpful tips from plant experts. She prefers buying plants from a reliable place and wants them to be of good quality. Lisa heard 
+ about Outback Nursery online and went there to buy plants because she liked what she saw and heard about them.
 
 
 
 ## Need statements
 
-   *   Sarah needs personalized recommendations and convenient solutions for her garden, considering her limited knowledge and busy schedule.
+   *  Sarah, who loves gardening, needs a way to get personalized tips and easy solutions for her garden so that she can make it look beautiful without 
+      spending too much time figuring things out.
  
-   *   Ryan needs reliable wholesale options and a diverse product range to efficiently supply quality plants and flowers to his clients.
+   *  Alex Floral Artisan needs a way to expand the flower shop's offerings with high-quality outdoor plants so that captivating displays can enhance 
+      the shop's ambiance and attract diverse customers.
 
-   *   Taylor needs eco-friendly plant varieties and innovative solutions to integrate sustainable greenery into urban spaces.
+   *  Lisa Event-Planner needs a way to find pretty flowers and outdoor plants for events so that she can make them beautiful and eco-friendly without 
+       any hassles.
 
     
 
 ## Call to actions
 
- *  Increase online and in-store sales:
-     [ Shop Now ]
+ *  Diverse Product Offering:
+     [ Plant Your Unique Garden ]
 
- *  Enhance customer engagement and satisfaction:
-     [ Join Our Green Community ]
+ * Enhance customer engagement and satisfaction:
+     [ Garden Bliss Guarantee ]
 
- *  Strengthen brand commitment to sustainability:
-     [ Discover Eco-Friendly Plants ]
+ * Quality Assurance and Sustainability Focus:
+     [ Green Harmony Pledge ]
 
  *  Contact Us Page:
      [ Let's Talk Plants ] 
