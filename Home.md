@@ -81,11 +81,11 @@
       *  Navigation Menu 
          *  Home
          *  About Us
-         *  Contact Us
          *  Products
          *  Services
          *  Blog
          *  Gift and Certificate
+         *  Contact Us 
  
   2.  Footer
      
@@ -109,12 +109,6 @@
    2. Meet the Team
    3. CTAs
 
-###  Contact Us
-   1. Contact Information
-   2. Map
-   3. Form
-   4. CTAs
-
  ### Products
    1. Product Categories
    2. Search and Filter Options
@@ -136,3 +130,9 @@
   1. Gift Collections
   2. How to Book
   3. CTAs  
+
+###  Contact Us
+   1. Contact Information
+   2. Map
+   3. Form
+   4. CTAs
