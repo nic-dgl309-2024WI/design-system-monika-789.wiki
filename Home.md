@@ -3,8 +3,8 @@
 
 ## Business goals
 
-   *  Diverse Product Offering.
-   *  Enhance customer engagement and satisfaction.
+   *  Diverse Product Offerings.
+   *  Enhanced customer engagement and satisfaction.
    *  Quality Assurance and Sustainability Focus.
 
 
