@@ -10,7 +10,7 @@
 
 ## Feedback
 
-* a summary of the feedback received:
+* A summary of the feedback received:
 
    - Business goals: The business goals mentioned on the website are related to online sales, which does not apply to Outback Nursery as they do not have 
      any online business. The goals mentioned on the website should be in line with the company's actual business model.
