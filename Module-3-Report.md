@@ -18,6 +18,10 @@ Based on the feedback received, I need to make the following changes:
 
 ## Revisions
 
+- Put the real colors into the color swatches on the Color page.
+- Add space to the text on the left side of the Typography page to make it look better.
+- Make sure the Spacing and Containers page looks like the Color page. Also, make the About Me page look different.
+- Add Services and Blog pages to the plan. Make more room in each part and add buttons.
 
 
 ## Reflections
