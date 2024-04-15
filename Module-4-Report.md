@@ -2,7 +2,7 @@
 
 
  ## Tasks
-- Set up Outback Nursery.
+### Set up Outback Nursery.
 - Rename your index.html page to 'design-system.html'.
 - Create a new index.html page for the Outback Nursery home page.
 - Create a new page called 'coming-soon.html' which will be the page that all page links on the home page navigation will link. 
@@ -11,7 +11,7 @@
 - Use the 'styles.css' stylesheet for new pages.
 
 
-## Outback Nursery Code
+### Outback Nursery Code
 - Code the Outback Nursery home page to match the revised wireframes.
 - Use BEM and namespaces for all selectors in your CSS stylesheet.
 - Comment all CSS.
@@ -21,7 +21,7 @@
 - Use vanilla JS, ensure that you do not use external JS components or libraries.
 - Optimize images.
 
-## Design System
+### Design System
 - Add headings and text to define content.
 - Use vertical spacing to chunk content.
 - Ensure consistent styling across all pages.
@@ -30,11 +30,11 @@
 - Combine similar components if applicable.
 - Link Demo Site to index.html.
 
-## Testing
+### Testing
 
 4C-1 Testing:
 
-### - Test the Outback Nursery home page:
+#### - Test the Outback Nursery home page:
 
 - **Quality Assurance Testing:**
   - Navigation: Check all links/buttons and fix broken ones.
