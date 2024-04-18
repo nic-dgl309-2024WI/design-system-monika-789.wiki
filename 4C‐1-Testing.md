@@ -8,7 +8,6 @@
 
 ### Functionality:
 - Forms submit successfully without any issues.
-- Modals close as intended without any errors.
 - Hover states are consistent across all elements.
 
 
