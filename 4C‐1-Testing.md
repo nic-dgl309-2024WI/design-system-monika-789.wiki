@@ -41,6 +41,7 @@
 
 
 
+![Screenshot 2024-04-18 225621](https://github.com/nic-dgl309-2024WI/design-system-monika-789/assets/144393563/8105166b-5da0-4b47-bb28-601d429b1e22)
 
 
 
